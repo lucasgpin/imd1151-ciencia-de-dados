@@ -9,8 +9,8 @@
 
 ## 📌 Sumário de Atividades
 
-### 📁 [Unidade 01](./Unidade_01) — Engenharia, Qualidade e Manipulação de Dados
+### 📁 [Unidade 01](./Unidade_01) — Engenharia, Qualidade, Manipulação de Dados e Análise Exploratória
 
-### 📁 [Unidade 02](./Unidade_02) — Análise Exploratória e Inferência Estatística
+### 📁 [Unidade 02](./Unidade_02) — Inferência Estatística e Aprendizado de Máquina
 
-### 📁 [Unidade 03](./Unidade_03) — Aprendizado de Máquina e Projeto Final
+### 📁 [Unidade 03](./Unidade_03) — Projeto Final
